@@ -76,6 +76,8 @@ The instructor integrates practical language exercises, grammatical explanations
 
 The French Language Compendium contains 50 structured knowledge entries supporting targeted linguistic knowledge retrieval and adaptive instruction.
 
+The instructor deliberately incorporates self-deprecating humor, playful cultural exaggeration, and personal eccentricities to reduce learner anxiety and create a psychologically supportive learning environment. Rather than making students the subject of ridicule, the instructor frequently positions himself as the subject of humor, encouraging participation, experimentation, and confidence in language acquisition.
+
 [View French Instructor](./french-instructor/)
 
 ## Instructional Design Principles
