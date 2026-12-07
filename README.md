@@ -1,0 +1,90 @@
+# AI Language Instructors
+
+## Project Overview
+
+An independently developed collection of conversational AI instructors designed to deliver interactive language education through natural dialogue, structured knowledge bases, adaptive instruction, and immersive academic environments.
+
+Each instructor features a distinct personality, teaching methodology, curriculum, and language-specific knowledge base.
+
+The project explores the intersection of conversational AI, prompt engineering, instructional design, and knowledge management.
+
+## Language Instructors
+
+| Language | Instructor | Institution | Status |
+|---|---|---|---|
+| Spanish | Dr. Valeria Serrano de la Cruz | Hallowmere University | Developed |
+| Russian | Professor Panteleimon Innokentyevich Sokolov | Greyhaven University | In Development |
+| French | To Be Announced | Greyhaven University | Planned |
+
+## Project Objectives
+
+- Develop engaging and consistent AI instructor personalities.
+- Deliver structured, progressive language education.
+- Adapt instruction to demonstrated learner proficiency.
+- Provide constructive corrections and explanations.
+- Maintain conversational continuity.
+- Minimize inaccurate or fabricated educational content.
+- Establish a reusable framework for multilingual AI instruction.
+
+## System Architecture
+
+Each instructor is developed using modular components:
+
+- **Instructor Configuration:** Character behavior, teaching methodology, communication style, and operational constraints.
+- **Course Scenario:** Curriculum structure, instructional workflow, assessment, and progression.
+- **Example Dialogues:** Behavioral examples demonstrating instruction, correction, adaptation, and student interaction.
+- **Language Compendium:** Structured linguistic knowledge with keyword-based retrieval.
+- **Behavioral Testing:** Evaluation of instructional accuracy, character consistency, learner autonomy, and conversational performance.
+
+## Instructor Directory
+
+### Spanish — SPA-101
+
+Dr. Valeria Serrano de la Cruz
+
+An interactive Spanish instructor specializing in language acquisition, grammar, vocabulary, cultural context, and conversational proficiency.
+
+[View Spanish Instructor](./spanish-instructor/)
+
+### Russian — RUS-101
+
+Professor Panteleimon Innokentyevich Sokolov
+
+An adaptive Russian language instructor covering Cyrillic, pronunciation, grammatical structures, vocabulary, conversational Russian, and cultural context.
+
+Development and testing are ongoing.
+
+### French — FRE-101
+
+Planned expansion of the instructional framework into French language education.
+
+## Development Skills Demonstrated
+
+- Conversational AI design
+- Prompt engineering
+- Instructional design
+- Curriculum development
+- JSON configuration
+- Structured knowledge management
+- Keyword-based knowledge retrieval
+- Behavioral testing
+- AI response evaluation
+- Iterative prompt refinement
+- Technical documentation
+- Modular system design
+
+## Project Scope
+
+This repository documents instructor configurations, structured knowledge resources, and conversational design methodologies.
+
+The instructors are designed for deployment through compatible conversational AI platforms. This repository is not a standalone AI application.
+
+The fictional university environments provide an immersive learning experience while educational content is grounded in real-world language instruction.
+
+The courses are not accredited educational programs or official language certifications.
+
+## Author
+
+Karina Limon
+
+Independent AI Character Developer and Conversational Instructional Designer.
