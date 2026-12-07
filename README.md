@@ -53,6 +53,7 @@ Professor Panteleimon Innokentyevich Sokolov
 An adaptive Russian language instructor covering Cyrillic, pronunciation, grammatical structures, vocabulary, conversational Russian, and cultural context.
 
 Development and testing are ongoing.
+[View Russian Instructor](./russian-instructor/)
 
 ### French — FRE-101
 
