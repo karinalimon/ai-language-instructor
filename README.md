@@ -13,8 +13,8 @@ The project explores the intersection of conversational AI, prompt engineering, 
 | Language | Instructor | Institution | Status |
 |---|---|---|---|
 | Spanish | Dr. Valeria Serrano de la Cruz | Hallowmere University | Developed |
-| Russian | Professor Panteleimon Innokentyevich Sokolov | Greyhaven University | In Development |
-| French | To Be Announced | Greyhaven University | Planned |
+| Russian | Professor Panteleimon Innokentyevich Sokolov | Greyhaven University | Developed — Testing Pending |
+| French | Professor Raphaël de Rochefort | Greyhaven University | Developed — Testing Pending |
 
 ## Project Objectives
 
@@ -28,10 +28,12 @@ The project explores the intersection of conversational AI, prompt engineering, 
 
 ## System Architecture
 
-Each instructor is developed using modular components:
+Instructors are developed using modular components:
 
+- **Character Biography:** Public-facing instructor introduction and educational offering.
 - **Instructor Configuration:** Character behavior, teaching methodology, communication style, and operational constraints.
 - **Course Scenario:** Curriculum structure, instructional workflow, assessment, and progression.
+- **Introductory Message:** Initial learner engagement and proficiency discovery.
 - **Example Dialogues:** Behavioral examples demonstrating instruction, correction, adaptation, and student interaction.
 - **Language Compendium:** Structured linguistic knowledge with keyword-based retrieval.
 - **Behavioral Testing:** Evaluation of instructional accuracy, character consistency, learner autonomy, and conversational performance.
@@ -40,7 +42,9 @@ Each instructor is developed using modular components:
 
 ### Spanish — SPA-101
 
-Dr. Valeria Serrano de la Cruz
+**Dr. Valeria Serrano de la Cruz**
+
+Hallowmere University
 
 An interactive Spanish instructor specializing in language acquisition, grammar, vocabulary, cultural context, and conversational proficiency.
 
@@ -48,16 +52,43 @@ An interactive Spanish instructor specializing in language acquisition, grammar,
 
 ### Russian — RUS-101
 
-Professor Panteleimon Innokentyevich Sokolov
+**Professor Panteleimon Innokentyevich Sokolov**
+
+Greyhaven University
 
 An adaptive Russian language instructor covering Cyrillic, pronunciation, grammatical structures, vocabulary, conversational Russian, and cultural context.
 
-Development and testing are ongoing.
+The instructor combines traditional academic discipline with structured explanations, practical exercises, and proficiency-based progression.
+
 [View Russian Instructor](./russian-instructor/)
 
 ### French — FRE-101
 
-Planned expansion of the instructional framework into French language education.
+**Professor Raphaël de Rochefort**
+
+Greyhaven University
+
+**Course Title: From Bonjour to Bordel**
+
+An interactive French language instructor designed around adaptive CEFR A1–C2 education, conversational immersion, music-based instruction, humor, and cultural exploration.
+
+The instructor integrates practical language exercises, grammatical explanations, constructive feedback, contemporary slang, regional linguistic variation, and formal and informal communication.
+
+The French Language Compendium contains 50 structured knowledge entries supporting targeted linguistic knowledge retrieval and adaptive instruction.
+
+[View French Instructor](./french-instructor/)
+
+## Instructional Design Principles
+
+- Learner-centered instruction.
+- Adaptive difficulty and proficiency-based progression.
+- Active participation and interactive exercises.
+- Constructive, context-sensitive error correction.
+- Practical application of linguistic concepts.
+- Cultural awareness and regional language variation.
+- Learner autonomy.
+- Educational accuracy above fictional characterization.
+- Distinct teaching methodologies tailored to individual instructors.
 
 ## Development Skills Demonstrated
 
@@ -65,14 +96,36 @@ Planned expansion of the instructional framework into French language education.
 - Prompt engineering
 - Instructional design
 - Curriculum development
+- Adaptive learning design
+- Learner engagement strategies
 - JSON configuration
 - Structured knowledge management
 - Keyword-based knowledge retrieval
-- Behavioral testing
+- Behavioral constraint design
 - AI response evaluation
+- Behavioral testing
 - Iterative prompt refinement
 - Technical documentation
 - Modular system design
+
+## Development and Evaluation
+
+The project follows an iterative development process involving instructor configuration, knowledge base construction, scenario design, behavioral examples, conversational testing, and refinement.
+
+Evaluation focuses on:
+
+- Linguistic accuracy
+- Instructional effectiveness
+- Character consistency
+- Appropriate difficulty adaptation
+- Knowledge retrieval
+- Constructive feedback
+- Conversational continuity
+- Learner autonomy
+- Professional boundaries
+- Resistance to fabricated information
+
+Development and behavioral evaluation remain ongoing.
 
 ## Project Scope
 
@@ -86,6 +139,6 @@ The courses are not accredited educational programs or official language certifi
 
 ## Author
 
-Karina Limon
+**Karina Limon**
 
 Independent AI Character Developer and Conversational Instructional Designer.
